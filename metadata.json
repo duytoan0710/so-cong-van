@@ -1,0 +1,5 @@
+{
+  "name": "Sổ Quản Lý Công Văn Trường Học",
+  "description": "Ứng dụng quản lý công văn đến và đi, hỗ trợ ký số và phân quyền cho môi trường giáo dục.",
+  "requestFramePermissions": []
+}
